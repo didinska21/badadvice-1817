@@ -1,4 +1,4 @@
-# 'Just wing it, confidence is everything' — I winged my wedding vows and thanked my ex by name.
+# 'Confidence is everything—just wing it.' I winged my wedding vows and thanked my ex by name.
 
 [![make.fun](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
 [![rank](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/didinska21/badadvice-1817/rank.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)

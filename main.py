@@ -9,7 +9,7 @@ front of everyone.
 import os
 
 LINE = (
-    "'Just wing it, confidence is everything' — I winged my "
+    "'Confidence is everything—just wing it.' I winged my "
     "wedding vows and thanked my ex by name."
 )
 
